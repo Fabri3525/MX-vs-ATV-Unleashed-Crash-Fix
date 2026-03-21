@@ -1,0 +1,14 @@
+{
+  "name": "mxvsatv-fix",
+  "version": "1.0.0",
+  "description": "A script that fixes MX vs. ATV Unleashed crashing when starting a race.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\""
+  },
+  "keywords": ["node", "md5", "hex", "crypto", "files"],
+  "author": "Fabri3525",
+  "license": "ISC",
+  "type": "commonjs"
+}
